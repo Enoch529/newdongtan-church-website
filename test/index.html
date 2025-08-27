@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>은사 발견 테스트</title>
+    <link rel="stylesheet" href="style.css?v=1.6">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <nav class="test-nav">
+            <a href="index.html" class="nav-item active">은사 발견 테스트</a>
+            <a href="observer.html" class="nav-item">관찰 진단서</a>
+        </nav>
+        
+        <header>
+            <h1>은사 발견 테스트</h1>
+            <p class="subtitle">당신의 영적 은사를 발견해보세요</p>
+        </header>
+
+        <div class="score-guide">
+            <h3>점수 안내</h3>
+            <p class="score-description">
+                3 = 항상, 확실히 그렇다<br>
+                2 = 대부분, 대체로 그렇다<br>
+                1 = 때때로, 가끔<br>
+                0 = 전혀, 절대로 그렇지 않다
+            </p>
+        </div>
+
+        <form id="giftTestForm">
+            <div class="name-section">
+                <label for="userName">이름:</label>
+                <input type="text" id="userName" name="userName" required placeholder="이름을 입력해주세요">
+            </div>
+            
+            <div class="phone-section">
+                <label for="userPhone">전화번호: <span class="optional">(선택사항)</span></label>
+                <input type="tel" id="userPhone" name="userPhone" placeholder="전화번호를 입력해주세요 (예: 010-1234-5678)">
+            </div>
+
+            <div class="progress-section">
+                <div class="progress-text">
+                    <span id="progressCount">0</span> / <span id="totalCount">133</span> 질문 완료
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+            <div class="questions-container">
+                <div id="questionsList"></div>
+            </div>
+
+            <div class="submit-section">
+                <button type="submit" id="submitBtn" disabled>결과 확인하기 (최소 1개 이상 답변 필요)</button>
+            </div>
+        </form>
+
+        <div id="results" class="results hidden">
+            <h2>은사 진단 결과</h2>
+            <div id="resultsContent"></div>
+            <button id="restartBtn" class="restart-btn">다시 시작하기</button>
+        </div>
+    </div>
+
+    <script src="script.js?v=2.2"></script>
+</body>
+</html> 

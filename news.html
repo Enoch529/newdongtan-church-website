@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="신동탄지구촌교회 주보 - 기독교한국침례회 신동탄지구촌교회는 지구촌교회(이동원 원로목사)에서 분립·개척되어 꾸준히 성장해 온 동탄 대표교회입니다.">
+<meta name="author" content="신동탄지구촌교회">
+<meta property="og:type" content="website">
+<meta property="og:title" content="신동탄지구촌교회 - 주보">
+<meta property="og:description" content="신동탄지구촌교회 주보 - 기독교한국침례회 신동탄지구촌교회는 지구촌교회(이동원 원로목사)에서 분립·개척되어 꾸준히 성장해 온 동탄 대표교회입니다.">
+<meta property="og:image" content="https://www.newdongtan.com/img/ogimage.jpg">
+<meta property="og:url" content="https://www.newdongtan.com">
+<link rel="canonical" href="https://www.newdongtan.com">
+<link rel="icon" href="https://www.newdongtan.com/img/favicon.png">
+<link rel="shortcut icon" href="https://www.newdongtan.com/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="https://www.newdongtan.com/img/favicon.png" type="image/png">	
+    <title>주보 - 신동탄지구촌교회</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Anton&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap" rel="stylesheet">
+    <style>
+        .news-section {
+            padding: 120px 20px 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* 지난주 주보 버튼 스타일 */
+        .archive-button-container {
+            display: flex;
+            justify-content: center;
+            margin: 50px 0 30px 0;
+        }
+
+        .archive-toggle-button {
+            background: #002734;
+            border: none;
+            padding: 10px 20px;
+            font-size: 0.9em;
+            font-weight: 600;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 39, 52, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .archive-toggle-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 39, 52, 0.4);
+        }
+
+        .archive-toggle-button:active {
+            transform: translateY(-1px);
+        }
+
+        /* 현재 주보 스타일 */
+        .current-newsletter {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .current-newsletter.hidden {
+            display: none;
+        }
+
+        .newsletter-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .newsletter-image:hover {
+            transform: scale(1.02);
+        }
+
+        /* 지난 주보 그리드 */
+        .archive-newsletter {
+            display: none;
+        }
+
+        .archive-newsletter.active {
+            display: block;
+        }
+
+        .archive-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .archive-item {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+            cursor: pointer;
+        }
+
+        .archive-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .archive-text-item {
+            background: white;
+            border: 2px solid #002734;
+            border-radius: 8px;
+            padding: 8px 20px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .archive-text-item:hover {
+            background: #002734;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0, 39, 52, 0.3);
+        }
+
+        .archive-date-text {
+            font-size: 1em;
+            font-weight: 600;
+            color: #002734;
+            transition: color 0.3s ease;
+        }
+
+        .archive-text-item:hover .archive-date-text {
+            color: white;
+        }
+
+        .archive-thumbnail {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .archive-info {
+            padding: 15px;
+        }
+
+        .archive-date {
+            font-size: 1.1em;
+            font-weight: 600;
+            color: #7f122b;
+            margin-bottom: 5px;
+        }
+
+        .archive-title {
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        /* 모달 스타일 */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+        }
+
+        .modal.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+            margin: auto;
+        }
+
+        .modal-image {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .modal-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.8);
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.5em;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .modal-nav:hover {
+            background: rgba(255, 255, 255, 1);
+        }
+
+        .modal-prev {
+            left: -60px;
+        }
+
+        .modal-next {
+            right: -60px;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            background: rgba(255, 255, 255, 0.8);
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            font-size: 1.5em;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .modal-close:hover {
+            background: rgba(255, 255, 255, 1);
+        }
+
+        .modal-info {
+            position: absolute;
+            bottom: -40px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            color: white;
+            font-size: 1.1em;
+        }
+
+        .page-indicator {
+            position: absolute;
+            bottom: -70px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 0.9em;
+        }
+
+        /* 모바일 최적화 */
+        @media (max-width: 768px) {
+            .news-section {
+                padding: 100px 15px 40px;
+            }
+
+            .tab-button {
+                padding: 12px 20px;
+                font-size: 1em;
+            }
+
+            .archive-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .modal-nav {
+                width: 40px;
+                height: 40px;
+                font-size: 1.2em;
+            }
+
+            .modal-prev {
+                left: -50px;
+            }
+
+            .modal-next {
+                right: -50px;
+            }
+
+            .modal-content {
+                max-width: 95%;
+                max-height: 85%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .modal-nav {
+                position: fixed;
+                top: auto;
+                bottom: 20px;
+                transform: none;
+            }
+
+            .modal-prev {
+                left: 20px;
+                bottom: 20px;
+            }
+
+            .modal-next {
+                right: 20px;
+                bottom: 20px;
+            }
+
+            .modal-close {
+                position: fixed;
+                top: 20px;
+                right: 20px;
+            }
+        }
+
+        /* 로딩 스타일 */
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #666;
+        }
+
+        .loading::after {
+            content: '';
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #7f122b;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-left: 10px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="main-nav">
+            <div class="logo">
+                <h1><a href="/index.html">신동탄지구촌교회</a></h1>
+            </div>
+            <button class="mobile-menu-btn">☰</button>
+            <ul class="nav-links">
+                <li>
+                    <a href="/about.html">교회안내</a>
+                    <div class="dropdown-menu">
+                        <a href="/about.html#vision">교회비전</a>
+                        <a href="/about.html#pastor">담임목사 소개</a>
+                        <a href="/about.html#worship">예배시간 안내</a>
+                        <a href="/about.html#location">오시는 길</a>
+                        <a href="/people.html">섬기는 사람들</a>
+                        <a href="https://www.instagram.com/newdongtangmc" target="_blank">교회 사진</a>
+                    </div>
+                </li>
+                <li><a href="/education.html">교육훈련과정</a></li>
+                <li><a href="/nextgen.html">다음세대</a></li>
+                <li><a href="/worship.html">Worship</a></li>
+                <li>
+                    <a href="/service.html">Service</a>
+                    <div class="dropdown-menu">
+                        <a href="/news.html">주보</a>
+                        <a href="/service.html#offering">헌금안내</a>
+                        <a href="/service.html#donation">기부금 영수증</a>
+                        <a href="https://gravel-capricious-swallow.glitch.me/" class="reservation-link">장소예약</a>
+                        <a href="/hymn-player/index.html">찬송가 악보</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="news-section">
+            <!-- 현재 주보 섹션 -->
+            <div class="current-newsletter" id="currentNewsletter">
+                <div class="loading">주보를 불러오는 중...</div>
+            </div>
+
+            <!-- 지난주 주보 버튼 -->
+            <div class="archive-button-container">
+                <button class="archive-toggle-button" onclick="toggleArchive()">지난 주보</button>
+            </div>
+
+            <!-- 지난 주보 섹션 -->
+            <div class="archive-newsletter" id="archiveNewsletter">
+                <div class="archive-grid" id="archiveGrid">
+                    <div class="loading">지난 주보를 불러오는 중...</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 이미지 뷰어 모달 -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <button class="modal-nav modal-prev" id="modalPrev">‹</button>
+            <img class="modal-image" id="modalImage" src="" alt="">
+            <button class="modal-nav modal-next" id="modalNext">›</button>
+            <div class="modal-info" id="modalInfo"></div>
+            <div class="page-indicator" id="pageIndicator"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="church-info">
+                <p>이용약관 | 개인정보취급방침 | 게시판 운영원칙</p>
+                <p>CopyRight 2024. 기독교한국침례회 신동탄지구촌교회. All Rights Reserved. | 문의: 031-376-3055</p>
+                <p>경기 화성시 동탄대로 23길 107</p>
+            </div>
+            <div class="social-links">
+                <a href="https://www.youtube.com/@ndtgmc" target="_blank" class="social-icon">
+                    <img src="/Images/low_logo/youtube22.png" alt="YouTube">
+                </a>
+                <a href="https://www.instagram.com/newdongtangmc" target="_blank" class="social-icon">
+                    <img src="/Images/low_logo/insta22.png" alt="Instagram">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // 전역 변수
+        let currentNewsletter = null;
+        let archiveNewsletters = [];
+        let currentModalData = null;
+        let currentImageIndex = 0;
+
+        // 페이지 로드 시 실행
+        document.addEventListener('DOMContentLoaded', function() {
+            loadNewsletterData();
+            initializeEventListeners();
+        });
+
+        // 주보 데이터 로드
+        async function loadNewsletterData() {
+            try {
+                const timestamp = new Date().getTime();
+                const response = await fetch(`/newslatter/config.json?t=${timestamp}`);
+                const data = await response.json();
+                
+                currentNewsletter = data.current;
+                
+                // archive 폴더에서 파일들을 자동으로 스캔
+                archiveNewsletters = await scanArchiveFiles();
+                
+                renderCurrentNewsletter();
+                renderArchiveNewsletters();
+            } catch (error) {
+                console.error('주보 데이터 로드 실패:', error);
+                document.getElementById('currentNewsletter').innerHTML = 
+                    '<p style="text-align: center; color: #666;">주보를 불러오는 중 오류가 발생했습니다.</p>';
+            }
+        }
+
+        // archive 폴더 파일들을 자동 스캔
+        async function scanArchiveFiles() {
+            try {
+                // 실제 업로드된 파일들만 표시 (자동 스캔 제거)
+                const knownFiles = [
+                    { date: '2025-08-17', files: ['250817-1.png', '250817-2.png'] },
+                    { date: '2025-08-10', files: ['250810-1.png', '250810-2.png'] },
+                    { date: '2025-08-03', files: ['250803-1.png', '250803-2.png'] },
+                    { date: '2025-07-27', files: ['250727-1.png', '250727-2.png'] },
+                    { date: '2025-07-20', files: ['250720-1.png', '250720-2.png'] },
+                    { date: '2025-07-13', files: ['250713-1.png', '250713-2.png'] },
+                    { date: '2025-07-06', files: ['250706-1.png', '250706-2.png'] }
+                ];
+
+                const foundNewsletters = [];
+
+                for (const fileGroup of knownFiles) {
+                    const exists = await checkFileExists(`/newslatter/archive/${fileGroup.files[0]}`);
+                    if (exists) {
+                        const dateObj = new Date(fileGroup.date);
+                        foundNewsletters.push({
+                            date: fileGroup.date,
+                            title: `${dateObj.getFullYear()}년 ${dateObj.getMonth() + 1}월 ${dateObj.getDate()}일 주보`,
+                            images: [
+                                `/newslatter/archive/${fileGroup.files[0]}`,
+                                `/newslatter/archive/${fileGroup.files[1]}`
+                            ]
+                        });
+                    }
+                }
+
+                // 날짜순 정렬 (최신순)
+                foundNewsletters.sort((a, b) => new Date(b.date) - new Date(a.date));
+                
+                return foundNewsletters;
+            } catch (error) {
+                console.error('Archive 파일 스캔 실패:', error);
+                return [];
+            }
+        }
+
+
+
+        // 단일 파일 존재 여부 확인
+        async function checkFileExists(fileUrl) {
+            try {
+                const response = await fetch(fileUrl, { method: 'HEAD' });
+                return response.ok;
+            } catch (error) {
+                return false;
+            }
+        }
+
+        // 현재 주보 렌더링
+        function renderCurrentNewsletter() {
+            const container = document.getElementById('currentNewsletter');
+            
+            if (!currentNewsletter || !currentNewsletter.images.length) {
+                container.innerHTML = '<p style="text-align: center; color: #666;">현재 표시할 주보가 없습니다.</p>';
+                return;
+            }
+
+            let html = '';
+            const timestamp = new Date().getTime();
+            currentNewsletter.images.forEach((image, index) => {
+                html += `
+                    <img src="${image}?t=${timestamp}" 
+                         alt="${currentNewsletter.title} ${index + 1}면" 
+                         class="newsletter-image"
+                         onclick="openModal('current', ${index})">
+                `;
+            });
+
+            container.innerHTML = html;
+        }
+
+        // 지난 주보 렌더링
+        function renderArchiveNewsletters() {
+            const container = document.getElementById('archiveGrid');
+            
+            if (!archiveNewsletters.length) {
+                container.innerHTML = '<p style="text-align: center; color: #666;">지난 주보가 없습니다.</p>';
+                return;
+            }
+
+            let html = '';
+            archiveNewsletters.forEach((newsletter, index) => {
+                // 날짜를 YYYYMMDD 형식으로 변환
+                const date = new Date(newsletter.date);
+                const dateString = `${date.getFullYear()}${String(date.getMonth() + 1).padStart(2, '0')}${String(date.getDate()).padStart(2, '0')}`;
+                
+                html += `
+                    <div class="archive-text-item" onclick="openModal('archive', 0, ${index})">
+                        <span class="archive-date-text">${dateString}</span>
+                    </div>
+                `;
+            });
+
+            container.innerHTML = html;
+        }
+
+        // 날짜 포맷팅
+        function formatDate(dateString) {
+            const date = new Date(dateString);
+            return `${date.getFullYear()}년 ${date.getMonth() + 1}월 ${date.getDate()}일`;
+        }
+
+        // 지난주 주보 토글
+        function toggleArchive() {
+            const archiveDiv = document.getElementById('archiveNewsletter');
+            const button = document.querySelector('.archive-toggle-button');
+            
+            if (archiveDiv.classList.contains('active')) {
+                archiveDiv.classList.remove('active');
+                button.textContent = '지난 주보';
+            } else {
+                archiveDiv.classList.add('active');
+                button.textContent = '지난 주보';
+            }
+        }
+
+        // 모달 열기
+        function openModal(type, imageIndex, archiveIndex = 0) {
+            const modal = document.getElementById('imageModal');
+            
+            if (type === 'current') {
+                currentModalData = {
+                    type: 'current',
+                    images: currentNewsletter.images,
+                    title: currentNewsletter.title
+                };
+            } else {
+                const newsletter = archiveNewsletters[archiveIndex];
+                currentModalData = {
+                    type: 'archive',
+                    images: newsletter.images,
+                    title: newsletter.title
+                };
+            }
+
+            currentImageIndex = imageIndex;
+            updateModalImage();
+            modal.classList.add('active');
+            
+            // 키보드 이벤트 활성화
+            document.addEventListener('keydown', handleKeyPress);
+        }
+
+        // 모달 닫기
+        function closeModal() {
+            const modal = document.getElementById('imageModal');
+            modal.classList.remove('active');
+            
+            // 키보드 이벤트 비활성화
+            document.removeEventListener('keydown', handleKeyPress);
+        }
+
+        // 모달 이미지 업데이트
+        function updateModalImage() {
+            if (!currentModalData) return;
+
+            const modalImage = document.getElementById('modalImage');
+            const modalInfo = document.getElementById('modalInfo');
+            const pageIndicator = document.getElementById('pageIndicator');
+
+            modalImage.src = currentModalData.images[currentImageIndex];
+            modalInfo.textContent = currentModalData.title;
+            pageIndicator.textContent = `${currentImageIndex + 1} / ${currentModalData.images.length}`;
+
+            // 네비게이션 버튼 표시/숨김
+            const prevBtn = document.getElementById('modalPrev');
+            const nextBtn = document.getElementById('modalNext');
+
+            prevBtn.style.display = currentImageIndex > 0 ? 'block' : 'none';
+            nextBtn.style.display = currentImageIndex < currentModalData.images.length - 1 ? 'block' : 'none';
+        }
+
+        // 이전/다음 이미지
+        function navigateModal(direction) {
+            if (!currentModalData) return;
+
+            if (direction === 'prev' && currentImageIndex > 0) {
+                currentImageIndex--;
+                updateModalImage();
+            } else if (direction === 'next' && currentImageIndex < currentModalData.images.length - 1) {
+                currentImageIndex++;
+                updateModalImage();
+            }
+        }
+
+        // 키보드 이벤트 처리
+        function handleKeyPress(e) {
+            switch (e.key) {
+                case 'Escape':
+                    closeModal();
+                    break;
+                case 'ArrowLeft':
+                    navigateModal('prev');
+                    break;
+                case 'ArrowRight':
+                    navigateModal('next');
+                    break;
+            }
+        }
+
+        // 이벤트 리스너 초기화
+        function initializeEventListeners() {
+
+            // 모달 이벤트
+            document.getElementById('modalClose').addEventListener('click', closeModal);
+            document.getElementById('modalPrev').addEventListener('click', () => navigateModal('prev'));
+            document.getElementById('modalNext').addEventListener('click', () => navigateModal('next'));
+
+            // 모달 배경 클릭 시 닫기
+            document.getElementById('imageModal').addEventListener('click', function(e) {
+                if (e.target === this) {
+                    closeModal();
+                }
+            });
+
+            // 터치 이벤트 (모바일)
+            let touchStartX = 0;
+            let touchEndX = 0;
+
+            document.getElementById('modalImage').addEventListener('touchstart', function(e) {
+                touchStartX = e.changedTouches[0].screenX;
+            });
+
+            document.getElementById('modalImage').addEventListener('touchend', function(e) {
+                touchEndX = e.changedTouches[0].screenX;
+                handleSwipe();
+            });
+
+            function handleSwipe() {
+                const swipeThreshold = 50;
+                const diff = touchStartX - touchEndX;
+
+                if (Math.abs(diff) > swipeThreshold) {
+                    if (diff > 0) {
+                        navigateModal('next');
+                    } else {
+                        navigateModal('prev');
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+# 시스템 파일
+.DS_Store
+Thumbs.db
+
+# 로그 파일
+*.log
+
+# 임시 파일
+*.tmp
+*.temp
+
+# 백업 파일
+*.bak
+*.backup
+
+# 캐시 파일
+.cache/
+*.cache
+
+# 환경 설정 파일 (보안상 제외)
+.env
+.env.local
+.env.production
+
+# IDE 설정 파일
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node.js (만약 사용한다면)
+node_modules/
+npm-debug.log*
+
+# 대용량 이미지 파일들 (GitHub 제한으로 인해 제외)
+Images/
+
+# resound 폴더 전체 제외
+resound/
+
+# hymn-player 폴더 전체 제외
+hymn-player/
+
+# 기타
+*.pid
+*.seed
+*.pid.lock

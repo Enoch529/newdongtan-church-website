@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WDJ7GGCR');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="신동탄지구촌교회 - 기독교한국침례회 신동탄지구촌교회는 지구촌교회(이동원 원로목사)에서 분립·개척되어 꾸준히 성장해 온 동탄 대표교회입니다.">
+	<meta name="author" content="신동탄지구촌교회">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="신동탄지구촌교회">
+	<meta property="og:description" content="신동탄지구촌교회 - 기독교한국침례회 신동탄지구촌교회는 지구촌교회(이동원 원로목사)에서 분립·개척되어 꾸준히 성장해 온 동탄 대표교회입니다.">
+	<meta property="og:image" content="https://www.newdongtan.com/img/ogimage.jpg">
+	<meta property="og:url" content="https://www.newdongtan.com">
+	<link rel="canonical" href="https://www.newdongtan.com">
+	<link rel="icon" href="https://www.newdongtan.com/img/favicon.png">
+	<link rel="shortcut icon" href="https://www.newdongtan.com/img/favicon.png" type="image/png">
+	<link rel="apple-touch-icon" href="https://www.newdongtan.com/img/favicon.png" type="image/png">
+    <title>신동탄지구촌교회</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Anton&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+	<meta name="naver-site-verification" content="c74d3caf2ce7a39dd41cdf7828bc8c878cdd15f1" />	
+	<meta name="google-site-verification" content="4S9HTAVUZbxJHmcqdwLSp4ofzDJwjPkW6XDdqGNZr9Y" />
+    <style>
+        /* 기본 스타일 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f3ef;
+        }
+        
+        /* 헤더 스타일 */
+        header {
+            background-color: #002937;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: background-color 0.3s ease;
+        }
+        
+        .main-nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            position: relative;
+        }
+
+        .logo h1 {
+            font-size: 1.2rem;
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .logo h1 a,
+        .logo h1 a:link,
+        .logo h1 a:visited,
+        .logo h1 a:hover,
+        .logo h1 a:active {
+            color: #fffefe !important;
+            text-decoration: none;
+        }
+
+        .video-section {
+            position: relative;
+            margin-top: 80px;
+            overflow: hidden;
+            background-color: #000;
+            width: 100%;
+        }
+
+        .video-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* 16:9 비율 */
+            height: 0;
+            overflow: hidden;
+            margin: 0 auto;
+        }
+
+        .video-container video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .welcome-section {
+            padding: 60px 20px;
+            text-align: center;
+            background-color: #f4f3ef;
+        }
+        
+        .welcome-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .welcome-content h2 {
+            font-family: 'Monoton', cursive;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            color: #7f122b;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .welcome-content .sub-text {
+            font-family: 'Monoton', cursive;
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            color: #666;
+            line-height: 1.4;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .main-text {
+            font-size: 1.1rem;
+            margin: 0;
+            line-height: 1.2;
+            color: #364259;
+        }
+        
+        .sub-text {
+            font-family: 'Shadows Into Light', cursive;
+            font-size: 1.5rem;
+            color: #364259;
+            margin-top: 10px;
+            text-align: center;
+        }
+        
+        /* 컬러풀 웰컴 섹션 */
+        .colorful-welcome {
+            position: relative;
+            padding: 6rem 2rem;
+            background: #a09d99;
+            overflow: hidden;
+        }
+        
+        .colorful-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+            color: #7f122b;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .colorful-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            color: #7f122b;
+        }
+        
+        .colorful-content p {
+            font-size: 1.2rem;
+            color: #7f122b;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        /* 중심 메시지 */
+        .center-message {
+            text-align: center;
+            padding: 4.5rem 2rem;  /* 6rem에서 25% 감소 */
+            background-color: #f4f3ef;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        
+        .center-message h2 {
+            font-family: 'Anton', sans-serif;
+            font-size: 3rem;
+            font-weight: 400;
+            letter-spacing: 2px;
+            color: #333;
+            margin: 0;
+            line-height: 1.2;
+            text-transform: uppercase;
+        }
+
+        .animated-text span {
+            display: inline-block;
+            opacity: 0;
+            transform: translateY(1em);
+            animation: fadeInUp 0.5s ease forwards;
+        }
+
+        .animated-text.reset span {
+            opacity: 0;
+            transform: translateY(1em);
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .center-message {
+                padding: 3rem 1rem;  /* 4rem에서 25% 감소 */
+            }
+            
+            .center-message h2 {
+                font-size: 2rem;
+                letter-spacing: 1px;
+            }
+
+            .sub-text {
+                font-size: 1.2rem;
+            }
+
+            .welcome-content h2 {
+                margin-bottom: 15px;
+            }
+
+            .logo {
+                gap: 0.5rem;
+            }
+
+            .logo h1 {
+                font-size: 1rem;
+            }
+        }
+        
+        .center-message video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        /* 온라인 예배 섹션 */
+        .online-worship {
+            position: relative;
+            padding: 2rem 1rem;
+            background: #f4f3ef;
+        }
+        
+        .gradient-background {
+            background: #f4f3ef;
+            color: #333;
+            text-align: center;
+            padding: 1.5rem 1rem;
+            border-radius: 10px;
+        }
+        
+        .online-worship h2 {
+            font-size: 1.28rem;
+            margin-bottom: 0.6rem;
+        }
+        
+        .online-worship p {
+            font-size: 0.77rem;
+            line-height: 1.4;
+        }
+        
+        .more-btn {
+            margin-top: 1.2rem;
+            padding: 0.5rem 1.2rem;
+            background-color: transparent;
+            border: 2px solid #333;
+            color: #333;
+            font-size: 0.64rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .more-btn:hover {
+            background-color: #333;
+            color: #f4f3ef;
+        }
+        
+        /* 푸터 */
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 2rem;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .church-info p {
+            font-size: 0.9rem;
+            color: #999;
+            line-height: 1.8;
+        }
+        
+        .church-info p:first-child {
+            margin-bottom: 0.5rem;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+        }
+        
+        .social-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .social-icon:hover {
+            transform: scale(1.1);
+        }
+        
+        .social-icon img {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+        }
+
+        .wide-image-menu {
+            position: relative;
+            margin: 0;
+            padding: 0;
+            background: none;
+            width: 100%;
+            height: auto;
+            overflow: visible;
+        }
+
+        .wide-image-container {
+            position: relative;
+            width: 100%;
+            max-width: none;
+            margin: 0;
+            background-color: #f4f3ef;
+            height: 530px;
+            overflow: visible;
+        }
+
+        .image-grid {
+            display: flex;
+            justify-content: space-between;
+            gap: 1.5mm;
+            width: 100%;
+            padding: 0;
+            height: 100%;
+            background-color: #f4f3ef;
+        }
+
+        .grid-item {
+            flex: 1;
+            position: relative;
+            overflow: hidden;
+            text-decoration: none;
+            height: 100%;
+            background-color: #1a1a1a;
+        }
+
+        .grid-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .grid-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.3s ease;
+        }
+
+        .grid-item:hover .overlay {
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+
+        .area-text {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 500;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        @media (max-width: 768px) {
+            .wide-image-container {
+                height: 300px;
+                overflow-x: auto;
+                overflow-y: hidden;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+                -ms-overflow-style: none;
+                padding: 0 10px;
+            }
+
+            .wide-image-container::-webkit-scrollbar {
+                display: none;
+            }
+
+            .image-grid {
+                display: flex;
+                flex-direction: row;
+                height: 100%;
+                padding: 0;
+                gap: 10px;
+                width: max-content;
+            }
+
+            .grid-item {
+                flex: 0 0 280px;
+                height: 100%;
+                min-width: 280px;
+            }
+
+            .grid-item img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+            .area-text {
+                font-size: 1.1rem;
+            }
+
+            .mobile-menu-links {
+                display: none;
+            }
+        }
+
+        .map-area-1, .map-area-2, .map-area-3, .map-area-4 {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 25%;
+            height: 100%;
+            pointer-events: none;
+        }
+
+        .map-area-1 {
+            left: 0;
+        }
+
+        .map-area-2 {
+            left: 25%;
+        }
+
+        .map-area-3 {
+            left: 50%;
+        }
+
+        .map-area-4 {
+            left: 75%;
+        }
+
+        .mobile-menu-links {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            padding: 1rem;
+        }
+
+        .mobile-menu-item {
+            display: block;
+            margin-bottom: 0.5rem;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        @media (max-width: 768px) {
+            .main-nav {
+                justify-content: space-between;
+            }
+            
+            .nav-links {
+                display: none;
+                margin-left: 0;
+            }
+        }
+
+        .position-section {
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+            padding: 4.5rem 2rem;  /* center-message와 동일한 패딩 */
+            margin: 0;
+            background: radial-gradient(circle at center, #ffffff 0%, #e8dfd7 50%, #364259 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            height: 120px;  /* welcome-section과 동일한 높이 */
+        }
+        
+        .position-content {
+            max-width: 1200px;
+            width: 100%;
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0.2rem;  /* welcome-section과 동일한 간격 */
+        }
+        
+        .position-content h2 {
+            color: #364259;
+            font-size: 1.8rem;  /* welcome-section과 동일한 폰트 크기 */
+            font-weight: 700;
+            margin: 0;
+            line-height: 1.2;
+            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.4);
+        }
+        
+        .position-content p {
+            color: #364259;
+            font-size: 1.1rem;  /* welcome-section과 동일한 폰트 크기 */
+            font-weight: 500;
+            margin: 0;
+            line-height: 1.2;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.4);
+        }
+
+        .position-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at center, transparent 0%, rgba(54, 66, 89, 0.2) 100%);
+            pointer-events: none;
+        }
+
+        .position-section::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(232, 223, 215, 0.2) 0%, transparent 50%, rgba(54, 66, 89, 0.2) 100%);
+            pointer-events: none;
+        }
+
+        @media (max-width: 768px) {
+            .position-section {
+                padding: 0;  /* 모바일에서는 패딩 제거 */
+                height: 100px;  /* welcome-section과 동일한 높이 유지 */
+            }
+            
+            .position-content h2 {
+                font-size: 1.4rem;  /* welcome-section과 동일한 모바일 폰트 크기 */
+                margin: 0;
+            }
+            
+            .position-content p {
+                font-size: 0.6rem;  /* welcome-section과 동일한 모바일 폰트 크기 */
+                letter-spacing: 1px;
+            }
+        }
+
+        /* 팝업 스타일 */
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            display: none;
+            justify-content: flex-start;
+            align-items: center;
+            z-index: 1000;
+            padding: 0 20px;
+        }
+
+        .popup-content {
+            position: relative;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 33.33%;
+            width: 33.33%;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .popup-close {
+            position: absolute;
+            top: -15px;
+            right: -15px;
+            width: 40px;
+            height: 40px;
+            background-color: #7f122b;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 24px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s;
+        }
+
+        .popup-close:hover {
+            background-color: #7f122b;
+        }
+
+        .popup-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .popup-buttons {
+            display: flex;
+            justify-content: center;
+            margin-top: 15px;
+            width: 100%;
+        }
+
+        .popup-button {
+            padding: 4px 12px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            transition: background-color 0.3s;
+            background-color: #f8f9fa;
+            color: #666;
+            border: 1px solid #ddd;
+            white-space: nowrap;
+        }
+
+        .popup-button:hover {
+            background-color: #e9ecef;
+        }
+
+        @media (max-width: 768px) {
+            .popup-content {
+                max-width: 90%;
+                width: 90%;
+            }
+            
+            .popup-button {
+                padding: 3px 10px;
+                font-size: 11px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .popup-content {
+                max-width: 95%;
+                width: 95%;
+            }
+            
+            .popup-button {
+                padding: 2px 8px;
+                font-size: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WDJ7GGCR"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- 팝업 오버레이 -->
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="popup-content">
+            <button class="popup-close" onclick="closePopup()">×</button>
+            <img src="/Images/popup/riseup_poster.png" class="popup-image" alt="Rise Up 2025">
+            <div class="popup-buttons">
+                <button class="popup-button" onclick="dontShowToday()">오늘 하루 보지않기</button>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <nav class="main-nav">
+            <div class="logo">
+                <h1><a href="index.html">신동탄지구촌교회</a></h1>
+            </div>
+            <ul class="nav-links">
+                <!-- 메뉴 항목들은 script.js에서 동적으로 생성됩니다 -->
+            </ul>
+            <button class="mobile-menu-btn">☰</button>
+        </nav>
+        <div class="mobile-menu-overlay"></div>
+    </header>
+
+    <main>
+        <section class="video-section">
+            <div class="video-container">
+                <video autoplay muted loop playsinline>
+                    <source src="/Images/Intro3.mp4" type="video/mp4">
+                    브라우저가 비디오 태그를 지원하지 않습니다.
+                </video>
+            </div>
+        </section>
+
+        <section class="welcome-section">
+            <div class="welcome-content">
+                <h2>Welcome to</h2>
+                <p class="sub-text">New Dongtan Global Mission Church</p>
+            </div>
+        </section>
+
+        <section class="position-section">
+            <div class="position-content">
+                <h2>포지션이 아니라 기름부으심이다</h2>
+                <p>Not Position, But Anointing</p>
+            </div>
+        </section>
+
+        <section class="center-message">
+            <h2 id="animatedText">Less Logic More Love</h2>
+        </section>
+
+        <section class="wide-image-menu">
+            <div class="wide-image-container">
+                <div class="image-grid">
+                    <a href="/worship.html#sermon" class="grid-item">
+                        <img src="/Images/DT_cam/section_edit_horizontal_1of4.png" alt="말씀">
+                        <div class="overlay">
+                            <span class="area-text">말씀</span>
+                        </div>
+                    </a>
+                    <a href="/worship.html#praise" class="grid-item">
+                        <img src="/Images/DT_cam/section_edit_horizontal_2of4.png" alt="찬양">
+                        <div class="overlay">
+                            <span class="area-text">찬양</span>
+                        </div>
+                    </a>
+                    <a href="/about.html#worship" class="grid-item">
+                        <img src="/Images/DT_cam/section_edit_horizontal_3of4.png" alt="예배안내">
+                        <div class="overlay">
+                            <span class="area-text">예배안내</span>
+                        </div>
+                    </a>
+                    <a href="/service.html#offering" class="grid-item">
+                        <img src="/Images/DT_cam/section_edit_horizontal_4of4.png" alt="헌금안내">
+                        <div class="overlay">
+                            <span class="area-text">헌금안내</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- 모바일용 백업 링크 -->
+            <div class="mobile-menu-links">
+                <a href="/worship.html#sermon" class="mobile-menu-item">말씀</a>
+                <a href="/worship.html#praise" class="mobile-menu-item">찬양</a>
+                <a href="/about.html#worship" class="mobile-menu-item">예배안내</a>
+                <a href="/service.html#offering" class="mobile-menu-item">헌금안내</a>
+            </div>
+        </section>
+
+        <section class="online-worship">
+            <div class="gradient-background">
+                <h2>신동탄지구촌교회 Online</h2>
+                <p>성령의 기름부으심과 능력으로 <br>하나님의 나라를 확장하며 세계를 향해 나아갑니다 </p>
+                <a href="https://www.youtube.com/@ndtgmc" target="_blank">
+                    <button class="more-btn">MORE</button>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="church-info">
+                <p>이용약관 | 개인정보취급방침 | 게시판 운영원칙</p>
+                <p>CopyRight 2024. 기독교한국침례회 신동탄지구촌교회. All Rights Reserved. | 문의: 031-376-3055</p>
+                <p>경기 화성시 동탄대로 23길 107</p>
+            </div>
+            <div class="social-links">
+                <a href="https://www.youtube.com/@ndtgmc" target="_blank" class="social-icon">
+                    <img src="/Images/low_logo/youtube22.png" alt="YouTube">
+                </a>
+                <a href="https://www.instagram.com/newdongtangmc" target="_blank" class="social-icon">
+                    <img src="/Images/low_logo/insta22.png" alt="Instagram">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // 팝업창 관련 함수들
+        function showPopup() {
+            const popup = document.getElementById('popupOverlay');
+            popup.style.display = 'flex';
+        }
+
+        function closePopup() {
+            const popup = document.getElementById('popupOverlay');
+            popup.style.display = 'none';
+        }
+
+        function dontShowToday() {
+            const today = new Date();
+            const tomorrow = new Date(today);
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            tomorrow.setHours(0, 0, 0, 0);
+            
+            localStorage.setItem('popupExpire', tomorrow.getTime());
+            closePopup();
+        }
+
+        // 페이지 로드 시 팝업창 표시 비활성화
+        document.addEventListener('DOMContentLoaded', function() {
+            // 팝업창 표시 기능 비활성화
+            const popup = document.getElementById('popupOverlay');
+            if (popup) {
+                popup.style.display = 'none';
+            }
+        });
+
+        // 기존 스크립트 내용
+        function highlightArea(index) {
+            const overlays = document.querySelectorAll('.image-map-overlay div');
+            if (overlays[index]) {
+                overlays[index].style.opacity = '1';
+            }
+        }
+
+        function unhighlightArea(index) {
+            const overlays = document.querySelectorAll('.image-map-overlay div');
+            if (overlays[index]) {
+                overlays[index].style.opacity = '0';
+            }
+        }
+
+        // 텍스트 애니메이션 함수
+        function animateText() {
+            const text = document.getElementById('animatedText');
+            const string = text.textContent;
+            text.innerHTML = '';
+            
+            string.split('').forEach((char, i) => {
+                const span = document.createElement('span');
+                span.textContent = char === ' ' ? '\u00A0' : char;
+                span.style.animationDelay = `${i * 0.1}s`;
+                text.appendChild(span);
+            });
+        }
+
+        // 애니메이션 리셋 및 반복 함수
+        function resetAndAnimateText() {
+            const text = document.getElementById('animatedText');
+            if (!text) return;
+
+            // 기존 애니메이션 초기화
+            text.classList.add('reset');
+            
+            // 약간의 지연 후 새로운 애니메이션 시작
+            setTimeout(() => {
+                text.classList.remove('reset');
+                animateText();
+            }, 100);
+        }
+
+        // 6초마다 애니메이션 반복
+        function startRepeatingAnimation() {
+            resetAndAnimateText(); // 초기 애니메이션 실행
+            setInterval(resetAndAnimateText, 6000); // 6초마다 반복
+        }
+
+        // 페이지 로드 시 애니메이션 시작
+        document.addEventListener('DOMContentLoaded', () => {
+            const animatedText = document.getElementById('animatedText');
+            if (animatedText) {
+                startRepeatingAnimation();
+            }
+        });
+    </script>
+</body>
+</html> 

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="신동탄지구촌교회 교육훈련과정 - 기독교한국침례회 신동탄지구촌교회는 지구촌교회(이동원 원로목사)에서 분립·개척되어 꾸준히 성장해 온 동탄 대표교회입니다.">
+<meta name="author" content="신동탄지구촌교회">
+<meta property="og:type" content="website">
+<meta property="og:title" content="교육훈련과정 - 신동탄지구촌교회">
+<meta property="og:description" content="신동탄지구촌교회 교육훈련과정 - 기독교한국침례회 신동탄지구촌교회는 지구촌교회(이동원 원로목사)에서 분립·개척되어 꾸준히 성장해 온 동탄 대표교회입니다.">
+<meta property="og:image" content="https://www.newdongtan.com/img/ogimage.jpg">
+<meta property="og:url" content="https://www.newdongtan.com">
+<link rel="canonical" href="https://www.newdongtan.com">
+<link rel="icon" href="https://www.newdongtan.com/img/favicon.png">
+<link rel="shortcut icon" href="https://www.newdongtan.com/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="https://www.newdongtan.com/img/favicon.png" type="image/png">	
+    <title>교육훈련과정 - 신동탄지구촌교회</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        .logo h1 a,
+        .logo h1 a:link,
+        .logo h1 a:visited,
+        .logo h1 a:hover,
+        .logo h1 a:active {
+            color: #fffefe !important;
+            text-decoration: none;
+        }
+
+        .education-section {
+            padding: 120px 20px 60px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .education-title {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .education-title h2 {
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .course-section {
+            margin-bottom: 80px;
+            background-color: #fff;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .course-title {
+            font-size: 1.8rem;
+            color: #1a365d;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e2e8f0;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        .course-content {
+            margin: 0 auto;
+            max-width: 800px;
+        }
+
+        .course-subtitle {
+            font-size: 1.3rem;
+            color: #2d4a7c;
+            margin: 25px 0 15px;
+            font-weight: 500;
+            text-align: center;
+        }
+
+        .course-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 auto;
+            display: inline-block;
+            text-align: left;
+        }
+
+        .course-list li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 12px;
+            color: #4a5568;
+            line-height: 1.6;
+        }
+
+        .course-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #4b6cb7;
+        }
+
+        .highlight {
+            color: #4b6cb7;
+            font-weight: 500;
+        }
+
+        .info-section {
+            background-color: #f8f9fa;
+            padding: 40px;
+            border-radius: 15px;
+            margin: 40px auto;
+            text-align: center;
+            max-width: 600px;
+        }
+
+        .info-section h3 {
+            font-size: 1.8rem;
+            color: #1a365d;
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+
+        .info-text {
+            color: #4a5568;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            word-break: keep-all;
+            text-align: center;
+        }
+
+        .info-text p {
+            margin-bottom: 15px;
+        }
+
+        .course-image-container {
+            position: relative;
+            background-color: rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .course-image {
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto;
+            display: block;
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        .course-image svg {
+            fill: #000;
+            color: #000;
+        }
+
+        .course-image svg text,
+        .course-image svg tspan {
+            fill: #000 !important;
+            color: #000 !important;
+        }
+
+        .course-image svg path,
+        .course-image svg rect,
+        .course-image svg circle {
+            stroke: #000;
+        }
+
+        .training-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin: 20px 0;
+        }
+
+        .training-category {
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .training-category:hover {
+            transform: translateY(-5px);
+        }
+
+        .training-category h4 {
+            color: #1a365d;
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .training-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .training-list li {
+            color: #4a5568;
+            margin-bottom: 12px;
+            padding-left: 20px;
+            position: relative;
+            font-size: 1.1rem;
+        }
+
+        .training-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #4b6cb7;
+        }
+
+        @media (max-width: 768px) {
+            .education-section {
+                padding: 100px 0 40px;
+            }
+
+            .education-title h2 {
+                font-size: 2rem;
+            }
+
+            .course-section {
+                padding: 30px 20px;
+            }
+
+            .course-title {
+                font-size: 1.5rem;
+            }
+
+            .course-subtitle {
+                font-size: 1.2rem;
+            }
+
+            .training-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .course-image-container {
+                width: 100%;
+                padding: 0;
+                margin: 0;
+            }
+            .course-image {
+                width: 100% !important;
+                margin: 0 0 20px 0;
+                padding: 0;
+                transform: scale(1.1);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="main-nav">
+            <div class="logo">
+                <h1><a href="index.html">신동탄지구촌교회</a></h1>
+            </div>
+            <ul class="nav-links">
+                <li>
+                    <a href="/about.html">교회안내</a>
+                    <div class="dropdown-menu">
+                        <a href="/about.html#vision">교회비전</a>
+                        <a href="/about.html#pastor">담임목사 소개</a>
+                        <a href="/about.html#worship">예배시간 안내</a>
+                        <a href="/about.html#location">오시는 길</a>
+                        <a href="/people.html">섬기는 사람들</a>
+                        <a href="https://www.instagram.com/newdongtangmc" target="_blank">교회 사진</a>
+                    </div>
+                </li>
+                <li><a href="/education.html">교육훈련과정</a></li>
+                <li><a href="/nextgen.html">다음세대</a></li>
+                <li><a href="/worship.html">Worship</a></li>
+                <li>
+                    <a href="/service.html">Service</a>
+                    <div class="dropdown-menu">
+                        <a href="/news.html">주보</a>
+                        <a href="/service.html#offering">헌금안내</a>
+                        <a href="/service.html#donation">기부금 영수증</a>
+                        <a href="https://gravel-capricious-swallow.glitch.me/" class="reservation-link">장소예약</a>
+                        <a href="/hymn-player/index.html">찬송가 악보</a>
+                    </div>
+                </li>
+            </ul>
+            <button class="mobile-menu-btn">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="education-section">
+            <div class="info-section" style="margin-top: 0;">
+                <h3>새가족 등록 안내</h3>
+                <div class="info-text">
+                    <p>매 주일 오전 8시, 10시, 12시 예배 후, 대예배실 맞은편에 위치한 <strong>새가족실</strong>에서 '새가족 등록 카드'를 작성하신 후 새가족 교육 과정에 참여하실 수 있습니다.</p>
+
+                    <p>새가족 교육은 아래의 두 과정으로 구성되어 있으며, 총 8주간 진행됩니다:</p>
+
+                    <ul style="list-style: none; padding-left: 20px;">
+                        <li style="margin-bottom: 10px;">• <strong>새생명의 길</strong> (4주 과정)</li>
+                        <li style="margin-bottom: 10px;">• <strong>새가족의 길</strong> (4주 과정)</li>
+                    </ul>
+
+                    <p>해당 교육 과정을 모두 수료하신 분께는 본 교회의 <strong>정교인 자격</strong>이 부여됩니다.</p>
+
+                    <p>믿음의 여정을 함께 하실 여러분을 진심으로 환영합니다.</p>
+
+    
+                </div>
+            </div>
+
+            <div class="course-image-container" style="background-color: transparent; width: 100%; max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; align-items: center;">
+                <img src="/Images/education_img/edd1.svg" alt="교육훈련과정 1" class="course-image" style="width: 130%; height: auto; display: block; margin-bottom: 20px; max-width: 100%;">
+                <img src="/Images/education_img/edd2.svg" alt="교육훈련과정 2" class="course-image" style="width: 130%; height: auto; display: block; margin-bottom: 20px; max-width: 100%;">
+                <img src="/Images/education_img/edd3.svg" alt="교육훈련과정 3" class="course-image" style="width: 130%; height: auto; display: block; margin-bottom: 20px; max-width: 100%;">
+                <img src="/Images/education_img/edd4.svg" alt="교육훈련과정 4" class="course-image" style="width: 130%; height: auto; display: block; max-width: 100%;">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="church-info">
+                <p>이용약관 | 개인정보취급방침 | 게시판 운영원칙</p>
+                <p>CopyRight 2024. 기독교한국침례회 신동탄지구촌교회. All Rights Reserved. | 문의: 031-376-3055</p>
+                <p>경기 화성시 동탄대로 23길 107</p>
+            </div>
+            <div class="social-links">
+                <a href="https://www.youtube.com/@ndtgmc" target="_blank" class="social-icon">
+                    <img src="/Images/low_logo/youtube22.png" alt="YouTube">
+                </a>
+                <a href="https://www.instagram.com/newdongtangmc" target="_blank" class="social-icon">
+                    <img src="/Images/low_logo/insta22.png" alt="Instagram">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 

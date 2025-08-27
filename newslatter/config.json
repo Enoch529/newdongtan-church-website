@@ -1,0 +1,16 @@
+{
+  "version": "2025-08-24-01",
+  "current": {
+    "date": "2025-08-24",
+    "title": "2025년 8월 24일 주보",
+    "images": [
+      "/newslatter/current/250824-1.png",
+      "/newslatter/current/250824-2.png"
+    ]
+  },
+  "archivePattern": {
+    "folder": "/newslatter/archive/",
+    "pattern": "YYMMDD-{1,2}.png",
+    "description": "파일명 패턴: 250824-1.png, 250824-2.png 형식"
+  }
+}

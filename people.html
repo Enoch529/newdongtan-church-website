@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="신동탄지구촌교회 섬기는 사람들 - 기독교한국침례회 신동탄지구촌교회는 지구촌교회(이동원 원로목사)에서 분립·개척되어 꾸준히 성장해 온 동탄 대표교회입니다.">
+<meta name="author" content="신동탄지구촌교회">
+<meta property="og:type" content="website">
+<meta property="og:title" content="섬기는 사람들 - 신동탄지구촌교회">
+<meta property="og:description" content="신동탄지구촌교회 섬기는 사람들 - 기독교한국침례회 신동탄지구촌교회는 지구촌교회(이동원 원로목사)에서 분립·개척되어 꾸준히 성장해 온 동탄 대표교회입니다.">
+<meta property="og:image" content="https://www.newdongtan.com/img/ogimage.jpg">
+<meta property="og:url" content="https://www.newdongtan.com">
+<link rel="canonical" href="https://www.newdongtan.com">
+<link rel="icon" href="https://www.newdongtan.com/img/favicon.png">
+<link rel="shortcut icon" href="https://www.newdongtan.com/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="https://www.newdongtan.com/img/favicon.png" type="image/png">
+	<title>섬기는 사람들 - 신동탄지구촌교회</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-image: url('/Images/background/peopleBG2.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            background-color: #e8dfd7;
+            transform: scaleX(-1);
+        }
+
+        body > * {
+            transform: scaleX(-1);
+        }
+
+        .logo h1 a,
+        .logo h1 a:link,
+        .logo h1 a:visited,
+        .logo h1 a:hover,
+        .logo h1 a:active {
+            color: #fffefe !important;
+            text-decoration: none;
+        }
+
+        .staff-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 120px 20px 40px;
+            background-color: rgba(232, 223, 215, 0.5);
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .staff-section {
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            font-family: 'Boldonse', sans-serif;
+            font-size: 1.2rem;
+            color: #364259;
+            text-align: left;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding-left: 20px;
+        }
+
+        /* Our Team을 제외한 섹션 타이틀 스타일 제거 */
+        .staff-section:not(:first-child) .section-title {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .staff-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 180px);
+            gap: 37.5px;
+            margin-bottom: 40px;
+            justify-content: start;
+            padding-left: 20px;
+            width: 100%;
+        }
+
+        .staff-card {
+            background: rgba(244, 243, 239, 0.9);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            width: 180px;
+            margin: 0;
+            flex-shrink: 0;
+        }
+
+        /* 호버 효과 제거 */
+        .staff-card:hover {
+            transform: none;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            border-color: transparent;
+        }
+
+        .staff-image-container {
+            position: relative;
+            width: 180px;
+            height: 180px;
+            overflow: hidden;
+            background-color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+
+        .staff-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 5%;
+            padding: 0;
+        }
+
+        /* 지현일 목사 이미지 특별 스타일 */
+        .staff-section:nth-child(2) .staff-card:nth-child(3) .staff-image {
+            object-position: 15% 5%;
+        }
+
+        /* 고은지 전도사 이미지 특별 스타일 */
+        .staff-section:nth-child(3) .staff-card:nth-child(6) .staff-image {
+            transform: scale(1.4rem);
+            object-position: center 5%;
+        }
+
+        /* 명주미 전도사 이미지 특별 스타일 */
+        .staff-section:nth-child(3) .staff-card:nth-child(5) .staff-image {
+            transform: scale(0.95);
+            object-position: center 5%;
+            background-color: #dcd7cf;
+        }
+
+        .staff-section:nth-child(3) .staff-card:nth-child(5) .staff-image-container {
+            background-color: #dcd7cf;
+        }
+
+        .staff-info {
+            padding: 15px;
+            text-align: center;
+            background-color: #ece0d3;
+        }
+
+        .staff-name {
+            font-size: 1.1rem;
+            color: #333;
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+
+        .staff-role {
+            font-size: 0.9rem;
+            color: #455B5D;
+        }
+
+        /* 담임목사님 섹션 특별 스타일 */
+        .staff-section:first-child .staff-grid {
+            display: grid;
+            grid-template-columns: 180px;
+            gap: 25px;
+            justify-content: start;
+            padding-left: 20px;
+        }
+
+        .staff-section:first-child .staff-card {
+            max-width: 180px;
+            margin: 0;
+            flex-shrink: 0;
+        }
+
+        @media (max-width: 768px) {
+            .staff-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 112.5px);
+                gap: 11.25px;
+                padding-left: 5px;
+                width: 100%;
+            }
+
+            .staff-card {
+                width: 112.5px;
+                max-width: 112.5px;
+                flex-shrink: 0;
+            }
+
+            .staff-image-container {
+                width: 112.5px;
+                height: 112.5px;
+                position: relative;
+            }
+
+            .staff-section:first-child .staff-grid {
+                grid-template-columns: 112.5px;
+                gap: 7.5px;
+                padding-left: 5px;
+                justify-content: start;
+                margin: 0;
+            }
+
+            .staff-section:first-child .staff-card {
+                max-width: 112.5px;
+                margin: 0;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+                margin-bottom: 1rem;
+                padding-left: 15px;
+            }
+
+            .staff-section:not(:first-child) .section-title {
+                font-size: 1rem;
+                margin-bottom: 0.8rem;
+            }
+
+            .staff-name {
+                font-size: 0.7rem;
+            }
+
+            .staff-role {
+                font-size: 0.6rem;
+            }
+
+            .staff-info {
+                padding: 4px;
+            }
+        }
+
+        /* 푸터 스타일 */
+        footer {
+            background-color: #364259;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .church-info p {
+            margin: 5px 0;
+            font-size: 13px;
+            color: #e8dfd7;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 10px;
+        }
+
+        .social-icon img {
+            width: 24px;
+            height: 24px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="main-nav">
+            <div class="logo">
+                <h1><a href="/index.html">신동탄지구촌교회</a></h1>
+            </div>
+            <button class="mobile-menu-btn">☰</button>
+            <ul class="nav-links">
+                <li>
+                    <a href="/about.html">교회안내</a>
+                    <div class="dropdown-menu">
+                        <a href="/about.html#vision">교회비전</a>
+                        <a href="/about.html#pastor">담임목사 소개</a>
+                        <a href="/about.html#worship">예배시간 안내</a>
+                        <a href="/about.html#location">오시는 길</a>
+                        <a href="/people.html">섬기는 사람들</a>
+                        <a href="https://www.instagram.com/newdongtangmc" target="_blank">교회 사진</a>
+                    </div>
+                </li>
+                <li><a href="/education.html">교육훈련과정</a></li>
+                <li><a href="/nextgen.html">다음세대</a></li>
+                <li><a href="/worship.html">Worship</a></li>
+                <li>
+                    <a href="/service.html">Service</a>
+                    <div class="dropdown-menu">
+                        <a href="/news.html">주보</a>
+                        <a href="/service.html#offering">헌금안내</a>
+                        <a href="/service.html#donation">기부금 영수증</a>
+                        <a href="https://gravel-capricious-swallow.glitch.me/" class="reservation-link">장소예약</a>
+                        <a href="/hymn-player/index.html">찬송가 악보</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 메인 컨텐츠 -->
+    <div class="staff-container">
+        <!-- 담임목사 섹션 -->
+        <div class="staff-section">
+            <h2 class="section-title">Senior Pastor</h2>
+            <div class="staff-grid">
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/00%20박춘광%20목사.jpeg" alt="담임목사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">박춘광 목사</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 목사 섹션 -->
+        <div class="staff-section">
+            <h2 class="section-title">Pastors</h2>
+            <div class="staff-grid">
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/1-2%20박성훈%20목사.jpeg" alt="목사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">박성훈 목사</div>
+                        <div class="staff-role">예배부 선교부 행정총괄</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/1-3%20이창륜%20목사.jpeg" alt="목사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">이창륜 목사</div>
+                        <div class="staff-role">장년1지구 장년총괄</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/1-4%20지현일%20목사.jpeg" alt="목사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">지현일 목사</div>
+                        <div class="staff-role">장년2지구 중보기도</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/1-5%20한석우%20목사.jpeg" alt="목사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">한석우 목사</div>
+                        <div class="staff-role">장년3지구 교육훈련</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/1-6 whang.jpeg" alt="목사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">황사라 목사</div>
+                        <div class="staff-role">교육훈련</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/1-7whangingoo.jpeg" alt="목사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">황인구 목사</div>
+                        <div class="staff-role">협동</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 전도사 섹션 -->
+        <div class="staff-section">
+            <h2 class="section-title">Junior Pastor</h2>
+            <div class="staff-grid">
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/2-0%20김루디아%20전도사.jpeg" alt="전도사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">김루디아 전도사</div>
+                        <div class="staff-role">장년1지구 새교우</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/2-1%20이준택%20전도사.jpeg" alt="전도사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">이준택 전도사</div>
+                        <div class="staff-role">청년1부 다음세대</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/2-2%20이상범%20전도사.jpeg" alt="전도사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">이상범 전도사</div>
+                        <div class="staff-role">청소년부</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/2-3%20박은희%20전도사.jpeg" alt="전도사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">박은희 전도사</div>
+                        <div class="staff-role">초등부(4-6)</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/2-4%20명주미%20전도사.jpeg" alt="전도사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">명주미 전도사</div>
+                        <div class="staff-role">장년3지구 전도폭발</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/2-5%20고은지%20전도사.jpeg" alt="전도사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">고은지 전도사</div>
+                        <div class="staff-role">유년부(1-3) 어와나</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/2-6%20김산호%20전도사.jpeg" alt="전도사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">김산호 전도사</div>
+                        <div class="staff-role">장년2지구 영아부</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/2-7%20박미소%20전도사.jpeg" alt="전도사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">박미소 전도사</div>
+                        <div class="staff-role">유치부</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/2-8%20최은정%20전도사.jpeg" alt="전도사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">최은정 전도사</div>
+                        <div class="staff-role">청년2부</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/2-9%20안미자%20전도사.jpeg" alt="전도사" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">안미자 전도사</div>
+                        <div class="staff-role">유아부</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 행정직원 섹션 -->
+        <div class="staff-section">
+            <h2 class="section-title">Administration Team</h2>
+            <div class="staff-grid">
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/3-1%20오시내%20간사.jpeg" alt="행정직원" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">오시내 간사</div>
+                        <div class="staff-role">행정실</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/3-2 choi.jpeg" alt="행정직원" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">최영택 간사</div>
+                        <div class="staff-role">시설관리</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 음향방송 섹션 -->
+        <div class="staff-section">
+            <h2 class="section-title">Media & Sound Team</h2>
+            <div class="staff-grid">
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/4-1%20박희선%20팀장.jpeg" alt="음향방송" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">박희선 팀장</div>
+                        <div class="staff-role">방송팀장</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/4-2%20김하늘%20간사.jpeg" alt="음향방송" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">김하늘 간사</div>
+                        <div class="staff-role">방송/음향</div>
+                    </div>
+                </div>
+                <div class="staff-card">
+                    <div class="staff-image-container">
+                        <img src="/Images/Person2/4-3%20임상혁%20간사.jpeg" alt="음향방송" class="staff-image">
+                    </div>
+                    <div class="staff-info">
+                        <div class="staff-name">임상혁 간사</div>
+                        <div class="staff-role">영상/자막</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 푸터 -->
+    <footer>
+        <div class="footer-content">
+            <div class="church-info">
+                <p>이용약관 | 개인정보취급방침 | 게시판 운영원칙</p>
+                <p>CopyRight 2024. 기독교한국침례회 신동탄지구촌교회. All Rights Reserved. | 문의: 031-376-3055</p>
+                <p>경기 화성시 동탄대로 23길 107</p>
+            </div>
+            <div class="social-links">
+                <a href="https://www.youtube.com/@ndtgmc" target="_blank" class="social-icon">
+                    <img src="/Images/low_logo/youtube22.png" alt="YouTube">
+                </a>
+                <a href="https://www.instagram.com/newdongtangmc" target="_blank" class="social-icon">
+                    <img src="/Images/low_logo/insta22.png" alt="Instagram">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 

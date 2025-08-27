@@ -1,0 +1,170 @@
+[
+  {
+    "userName": "테스트 3",
+    "timestamp": "2025-07-27T04:53:28.827Z",
+    "topGifts": [
+      {
+        "rank": 1,
+        "giftCode": "D",
+        "giftName": "예능(창의적 의사전달)",
+        "score": 8
+      },
+      {
+        "rank": 2,
+        "giftCode": "A",
+        "giftName": "다스림",
+        "score": 7
+      },
+      {
+        "rank": 3,
+        "giftCode": "G",
+        "giftName": "전도",
+        "score": 7
+      }
+    ]
+  },
+  {
+    "userName": "테스트 4",
+    "timestamp": "2025-07-27T04:55:18.125Z",
+    "topGifts": [
+      {
+        "rank": 1,
+        "giftCode": "B",
+        "giftName": "사도",
+        "score": 10
+      },
+      {
+        "rank": 2,
+        "giftCode": "F",
+        "giftName": "권위",
+        "score": 8
+      },
+      {
+        "rank": 3,
+        "giftCode": "A",
+        "giftName": "다스림",
+        "score": 7
+      }
+    ]
+  },
+  {
+    "userName": "테스트 5",
+    "timestamp": "2025-07-27T05:03:52.034Z",
+    "topGifts": [
+      {
+        "rank": 1,
+        "giftCode": "G",
+        "giftName": "전도",
+        "score": 5
+      },
+      {
+        "rank": 2,
+        "giftCode": "K",
+        "giftName": "대접",
+        "score": 5
+      },
+      {
+        "rank": 3,
+        "giftCode": "L",
+        "giftName": "중보기도(도고)",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "userName": "테스트 6",
+    "timestamp": "2025-07-27T05:04:48.932Z",
+    "topGifts": [
+      {
+        "rank": 1,
+        "giftCode": "E",
+        "giftName": "영분별",
+        "score": 5
+      },
+      {
+        "rank": 2,
+        "giftCode": "J",
+        "giftName": "돕는 것",
+        "score": 5
+      },
+      {
+        "rank": 3,
+        "giftCode": "O",
+        "giftName": "긍휼",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "userName": "테스트 7",
+    "timestamp": "2025-07-27T05:06:30.276Z",
+    "topGifts": [
+      {
+        "rank": 1,
+        "giftCode": "E",
+        "giftName": "영분별",
+        "score": 5
+      },
+      {
+        "rank": 2,
+        "giftCode": "M",
+        "giftName": "지식",
+        "score": 5
+      },
+      {
+        "rank": 3,
+        "giftCode": "D",
+        "giftName": "예능(창의적 의사전달)",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "userName": "테스트 8",
+    "timestamp": "2025-07-27T05:07:57.993Z",
+    "topGifts": [
+      {
+        "rank": 1,
+        "giftCode": "E",
+        "giftName": "영분별",
+        "score": 5
+      },
+      {
+        "rank": 2,
+        "giftCode": "I",
+        "giftName": "구제",
+        "score": 5
+      },
+      {
+        "rank": 3,
+        "giftCode": "M",
+        "giftName": "지식",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "userName": "테스트 9",
+    "timestamp": "2025-07-27T05:09:41.134Z",
+    "topGifts": [
+      {
+        "rank": 1,
+        "giftCode": "L",
+        "giftName": "중보기도(도고)",
+        "score": 5
+      },
+      {
+        "rank": 2,
+        "giftCode": "Q",
+        "giftName": "목사",
+        "score": 5
+      },
+      {
+        "rank": 3,
+        "giftCode": "G",
+        "giftName": "전도",
+        "score": 4
+      }
+    ]
+  }
+]

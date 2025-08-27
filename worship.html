@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="신동탄지구촌교회 예배와 말씀 - 기독교한국침례회 신동탄지구촌교회는 지구촌교회(이동원 원로목사)에서 분립·개척되어 꾸준히 성장해 온 동탄 대표교회입니다.">
+<meta name="author" content="신동탄지구촌교회">
+<meta property="og:type" content="website">
+<meta property="og:title" content="예배와 말씀 - 신동탄지구촌교회">
+<meta property="og:description" content="신동탄지구촌교회 예배와 말씀 - 기독교한국침례회 신동탄지구촌교회는 지구촌교회(이동원 원로목사)에서 분립·개척되어 꾸준히 성장해 온 동탄 대표교회입니다.">
+<meta property="og:image" content="https://www.newdongtan.com/img/ogimage.jpg">
+<meta property="og:url" content="https://www.newdongtan.com">
+<link rel="canonical" href="https://www.newdongtan.com">
+<link rel="icon" href="https://www.newdongtan.com/img/favicon.png">
+<link rel="shortcut icon" href="https://www.newdongtan.com/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="https://www.newdongtan.com/img/favicon.png" type="image/png">	
+    <title>예배와 말씀 - 신동탄지구촌교회</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&display=swap" rel="stylesheet">
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="js/youtube-loader.js"></script>
+    <style>
+        .worship-container {
+            padding: 120px 20px 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .main-video-section {
+            margin-bottom: 80px;
+        }
+
+        .main-video-container {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16/9;
+            margin-bottom: 20px;
+            cursor: pointer;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .main-video-container:hover {
+            transform: translateY(-5px);
+        }
+
+        .main-video-container:hover .video-overlay {
+            opacity: 1;
+        }
+
+        .main-video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 10px;
+        }
+
+        .video-description {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #333;
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .section-title {
+            font-family: 'Boldonse', sans-serif;
+            font-size: 1.8rem;
+            color: #364259;
+            text-align: left;
+            margin-bottom: 1.5rem;
+            padding-left: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .video-item {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16/9;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            background-color: #000;
+        }
+
+        .video-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .video-thumbnail {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .video-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.1);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .video-item:hover .video-overlay {
+            opacity: 1;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            z-index: 1000;
+        }
+
+        .modal-content {
+            position: relative;
+            width: 90%;
+            max-width: 960px;
+            margin: 50px auto;
+            padding-bottom: 56.25%;
+        }
+
+        .modal iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            color: white;
+            font-size: 30px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .video-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .worship-container {
+                padding: 100px 15px 40px;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+                margin-bottom: 1rem;
+                padding-left: 15px;
+            }
+        }
+
+        .logo h1 a,
+        .logo h1 a:link,
+        .logo h1 a:visited,
+        .logo h1 a:hover,
+        .logo h1 a:active {
+            color: #fffefe !important;
+            text-decoration: none;
+        }
+
+        .nav-links a,
+        .nav-links a:link,
+        .nav-links a:visited {
+            color: #fdfdfd !important;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:active {
+            color: #ffa500 !important;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            z-index: 1000;
+            position: relative;
+        }
+
+        .nav-links li {
+            position: relative;
+            padding: 10px 0;
+        }
+
+        .nav-links .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: rgba(0, 0, 0, 0.8);
+            padding: 15px 0;
+            border-radius: 5px;
+            min-width: 180px;
+            z-index: 1000;
+        }
+
+        .nav-links li:hover .dropdown-menu {
+            display: block;
+        }
+
+        .dropdown-menu a {
+            display: block;
+            padding: 10px 20px;
+            color: white !important;
+            text-decoration: none;
+            text-align: center;
+            font-size: 0.9rem;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .dropdown-menu a:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: #ffa500 !important;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links .dropdown-menu {
+                position: static;
+                transform: none;
+                background-color: rgba(0, 0, 0, 0.5);
+                padding: 10px 0;
+                margin-top: 10px;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="main-nav">
+            <div class="logo">
+                <h1><a href="/index.html">신동탄지구촌교회</a></h1>
+            </div>
+            <ul class="nav-links">
+                <li>
+                    <a href="/about.html">교회안내</a>
+                    <div class="dropdown-menu">
+                        <a href="/about.html#vision">교회비전</a>
+                        <a href="/about.html#pastor">담임목사 소개</a>
+                        <a href="/about.html#worship">예배시간 안내</a>
+                        <a href="/about.html#location">오시는 길</a>
+                        <a href="/people.html">섬기는 사람들</a>
+                        <a href="https://www.instagram.com/newdongtangmc" target="_blank">교회 사진</a>
+                    </div>
+                </li>
+                <li><a href="/education.html">교육훈련과정</a></li>
+                <li><a href="/nextgen.html">다음세대</a></li>
+                <li><a href="/worship.html">Worship</a></li>
+                <li>
+                    <a href="/service.html">Service</a>
+                    <div class="dropdown-menu">
+                        <a href="/news.html">주보</a>
+                        <a href="/service.html#offering">헌금안내</a>
+                        <a href="/service.html#donation">기부금 영수증</a>
+                        <a href="https://gravel-capricious-swallow.glitch.me/" class="reservation-link">장소예약</a>
+                        <a href="/hymn-player/index.html">찬송가 악보</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="worship-container">
+        <section id="sermon" class="main-video-section">
+            <h2 class="section-title">Sermon</h2>
+            <div class="video-grid" id="sermon-grid">
+                <!-- 설교 영상 그리드는 JavaScript로 동적 생성됩니다 -->
+            </div>
+        </section>
+
+        <section id="praise" class="main-video-section">
+            <h2 class="section-title">Praise</h2>
+            <div class="video-grid" id="praise-grid">
+                <!-- 찬양 영상 그리드는 JavaScript로 동적 생성됩니다 -->
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Project</h2>
+            <div class="video-grid" id="project-grid">
+                <!-- 프로젝트 영상 그리드는 JavaScript로 동적 생성됩니다 -->
+            </div>
+        </section>
+    </main>
+
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeVideoModal()">&times;</span>
+            <iframe id="modalVideo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="church-info">
+                <p>이용약관 | 개인정보취급방침 | 게시판 운영원칙</p>
+                <p>CopyRight 2024. 기독교한국침례회 신동탄지구촌교회. All Rights Reserved. | 문의: 031-376-3055</p>
+                <p>경기 화성시 동탄대로 23길 107</p>
+            </div>
+            <div class="social-links">
+                <a href="https://www.youtube.com/@ndtgmc" target="_blank" class="social-icon">
+                    <img src="/Images/low_logo/youtube22.png" alt="YouTube">
+                </a>
+                <a href="https://www.instagram.com/newdongtangmc" target="_blank" class="social-icon">
+                    <img src="/Images/low_logo/insta22.png" alt="Instagram">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // 동적으로 영상 모달 열기
+        function openVideoModal(videoId) {
+            const modal = document.getElementById('videoModal');
+            const modalVideo = document.getElementById('modalVideo');
+            modalVideo.src = `https://www.youtube.com/embed/${videoId}?rel=0&autoplay=1`;
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        // 영상 모달 닫기
+        function closeVideoModal() {
+            const modal = document.getElementById('videoModal');
+            const modalVideo = document.getElementById('modalVideo');
+            modalVideo.src = '';
+            modal.style.display = 'none';
+            document.body.style.overflow = '';
+        }
+        
+        // 페이지 로드 시 모달 관련 이벤트 처리만 남김
+        window.addEventListener('DOMContentLoaded', () => {
+            // ESC 키로 모달 닫기
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    closeVideoModal();
+                }
+            });
+        });
+    </script>
+</body>
+</html> 
